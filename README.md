@@ -1,2 +1,2 @@
 # Lucky-draw
-lucky one wins
+May the lucky one wins
